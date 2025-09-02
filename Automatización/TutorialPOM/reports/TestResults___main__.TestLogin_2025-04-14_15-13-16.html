@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Unittest Results</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css" integrity="sha384-1q8mTJOASx8j1Au+a5WDVnPi2lkFfwwEAa8hDDdjZlpLegxhjVME1fgjWPGmkzs7" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-xs-12">
+                <h2 class="text-capitalize">Unittest Results</h2>
+                <p class='attribute'><strong>Start Time: </strong>2025-04-14 15:13:16</p>
+                <p class='attribute'><strong>Duration: </strong>71 ms</p>
+                <p class='attribute'><strong>Summary: </strong>Total: 1, Pass: 0, Error: 1</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-xs-12 col-sm-10 col-md-10">
+                <table class='table table-hover table-responsive'>
+                    <thead>
+                        <tr>
+                            <th>__main__.TestLogin</th>
+                            <th>Status</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class='warning'>
+                            <td class="col-xs-10">test_login_1_test_login</td>
+                            <td class="col-xs-1">
+                                <span class="label label-warning" style="display:block;width:40px;">Error</span>
+                            </td>
+                            <td class="col-xs-1">
+                                <button class="btn btn-default btn-xs">View</button>
+                            </td>
+                        </tr>
+                        <tr style="display:none;">
+                            <td class="col-xs-9" colspan="3"><p style="color:maroon;">NoSuchElementException: Message: no such element: Unable to locate element: {"method":"css selector","selector":"[name="username"]"}
+  (Session info: chrome=135.0.7049.85); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF60CB45335+78597]
+	GetHandleVerifier [0x00007FF60CB45390+78688]
+	(No symbol) [0x00007FF60C8F91AA]
+	(No symbol) [0x00007FF60C94F149]
+	(No symbol) [0x00007FF60C94F3FC]
+	(No symbol) [0x00007FF60C9A2467]
+	(No symbol) [0x00007FF60C97712F]
+	(No symbol) [0x00007FF60C99F2BB]
+	(No symbol) [0x00007FF60C976EC3]
+	(No symbol) [0x00007FF60C9403F8]
+	(No symbol) [0x00007FF60C941163]
+	GetHandleVerifier [0x00007FF60CDEEEED+2870973]
+	GetHandleVerifier [0x00007FF60CDE9698+2848360]
+	GetHandleVerifier [0x00007FF60CE06973+2967875]
+	GetHandleVerifier [0x00007FF60CB6017A+188746]
+	GetHandleVerifier [0x00007FF60CB6845F+222255]
+	GetHandleVerifier [0x00007FF60CB4D2B4+111236]
+	GetHandleVerifier [0x00007FF60CB4D462+111666]
+	GetHandleVerifier [0x00007FF60CB33589+5465]
+	BaseThreadInitThunk [0x00007FFB0AF0E8D7+23]
+	RtlUserThreadStart [0x00007FFB0C6514FC+44]
+</p><p style="color:maroon;">Traceback (most recent call last):
+  File "C:\Users\ghjkl\PycharmProjects\TutorialPOM\.venv\Lib\site-packages\ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+  File "C:\Users\ghjkl\PycharmProjects\TutorialPOM\test_cases\test_login.py", line 23, in test_login
+    self.login_page.login_in_app(username=username,password=password)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ghjkl\PycharmProjects\TutorialPOM\page_objects\login_page.py", line 13, in login_in_app
+    username_input = self.driver.find_element(By.NAME, value=self.USERNAME_INPUT)
+  File "C:\Users\ghjkl\PycharmProjects\TutorialPOM\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 898, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ghjkl\PycharmProjects\TutorialPOM\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 429, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\ghjkl\PycharmProjects\TutorialPOM\.venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"css selector","selector":"[name="username"]"}
+  (Session info: chrome=135.0.7049.85); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF60CB45335+78597]
+	GetHandleVerifier [0x00007FF60CB45390+78688]
+	(No symbol) [0x00007FF60C8F91AA]
+	(No symbol) [0x00007FF60C94F149]
+	(No symbol) [0x00007FF60C94F3FC]
+	(No symbol) [0x00007FF60C9A2467]
+	(No symbol) [0x00007FF60C97712F]
+	(No symbol) [0x00007FF60C99F2BB]
+	(No symbol) [0x00007FF60C976EC3]
+	(No symbol) [0x00007FF60C9403F8]
+	(No symbol) [0x00007FF60C941163]
+	GetHandleVerifier [0x00007FF60CDEEEED+2870973]
+	GetHandleVerifier [0x00007FF60CDE9698+2848360]
+	GetHandleVerifier [0x00007FF60CE06973+2967875]
+	GetHandleVerifier [0x00007FF60CB6017A+188746]
+	GetHandleVerifier [0x00007FF60CB6845F+222255]
+	GetHandleVerifier [0x00007FF60CB4D2B4+111236]
+	GetHandleVerifier [0x00007FF60CB4D462+111666]
+	GetHandleVerifier [0x00007FF60CB33589+5465]
+	BaseThreadInitThunk [0x00007FFB0AF0E8D7+23]
+	RtlUserThreadStart [0x00007FFB0C6514FC+44]
+
+</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="3">
+                                Total: 1, Pass: 0, Error: 1 -- Duration: 71 ms
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
+    <script type="text/javascript">
+        $(document).ready(function(){
+            $('td').on('click', '.btn', function(e){
+                e.preventDefault();
+                e.stopImmediatePropagation();
+                var $this = $(this);
+                var $nextRow = $this.closest('tr').next('tr');
+                $nextRow.slideToggle("fast");
+                $this.text(function(i, text){
+                    if (text === 'View') {
+                        return 'Hide';
+                    } else {
+                        return 'View';
+                    };
+                });
+            });
+        });
+    </script>
+</body>
+</html
